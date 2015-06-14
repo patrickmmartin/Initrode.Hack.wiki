@@ -2,7 +2,7 @@
 
 This is the repo to support the minitalk  - 
 
-[I'm a relative reference to the repository README](../blob/master/README.md)
+[I'm a relative reference to the talk PPTX](../raw/master/docs/Initrode.Hack().pptx)
 
 # Slide Decks
 
