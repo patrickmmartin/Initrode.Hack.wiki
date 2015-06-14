@@ -2,6 +2,8 @@
 
 This is the repo to support the minitalk  - 
 
+[I'm a relative reference to the repository README](../blob/master/README.md)
+
 # Slide Decks
 
 ## Current output
