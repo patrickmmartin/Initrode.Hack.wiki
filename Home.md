@@ -7,7 +7,8 @@ This is the repo to support the minitalk  -
 ## Current output
 
 ## Versioned output
-[[../blob/master/docs/Initrode.Hack().pptx]]
+[../blob/master/docs/Initrode.Hack().pptx]
+[../../blob/master/docs/Initrode.Hack().pptx]
 
 [/Initrode.Hack().pptx](../../blob/master/docs/Initrode.Hack().pptx)
 
