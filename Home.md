@@ -9,4 +9,6 @@ Code for the example apps and
 
 ## Versioned output
 ### Matching release 0.2
-[Initrode.Hack().pptx](../raw/master/docs/Initrode.Hack().pptx)
+[Initrode.Hack().pptx](../raw/0.2/docs/Initrode.Hack().pptx)
+
+
