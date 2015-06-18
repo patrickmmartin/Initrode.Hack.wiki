@@ -1,7 +1,6 @@
 # Welcome to the Initrode.Hack wiki!
 
-
-[I'm a relative reference to the talk PPTX](../raw/master/docs/Initrode.Hack().pptx)
+Code for the example apps and 
 
 # Slide Decks
 
