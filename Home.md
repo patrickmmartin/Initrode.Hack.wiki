@@ -1,7 +1,5 @@
 # Welcome to the Initrode.Hack wiki!
 
-This is the repo to support the minitalk  - 
-
 
 [I'm a relative reference to the talk PPTX](../raw/master/docs/Initrode.Hack().pptx)
 
@@ -11,5 +9,5 @@ This is the repo to support the minitalk  -
 [Initrode.Hack().pptx](../raw/master/docs/Initrode.Hack().pptx)
 
 ## Versioned output
-### Matching release 0.1
+### Matching release 0.2
 [Initrode.Hack().pptx](../raw/master/docs/Initrode.Hack().pptx)
